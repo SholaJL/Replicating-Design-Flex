@@ -1,0 +1,335 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    margin: 0;
+    padding: 0;
+    padding-top: 40px;
+    overflow-x: hidden;
+}
+
+
+
+
+
+#navbar {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: rgb(236, 236, 236);
+    justify-content: space-around;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    height: 70px;
+    z-index: 1;
+    top: 0;
+}
+
+#navlinks {
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap;
+    width: 30%;
+    justify-content: center;
+}
+
+#navlinks a {
+    text-decoration: none;
+    font-weight: 80%;
+    color: black;
+    padding: 15px;
+}
+
+#navlinks a:hover {
+    background-color: #c9c6c6;
+}
+
+
+
+
+
+#bgImg {
+    position: relative;
+    width: 98%;
+    margin: 0 auto;
+}
+#bgImgContainer{
+    position: relative;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    
+    background-image: 
+        linear-gradient(to bottom, rgba(0,0,0,0.5), rgba(0,0,0,0.2)),
+        url('Images/bannercat.webp');
+    background-size: cover;
+    background-position: center;
+}
+#bgImgContainer img{
+    width: 100%;
+    height: auto;
+}
+
+#bgImgTxt{
+    position: absolute;
+    bottom: 40%;
+    left: 0;
+    right: 0;
+    margin: auto;
+    color: white;
+    text-align: center;
+}
+
+#bgImgTxt h2{
+    font-size: 3em
+}
+
+
+
+
+
+
+
+
+
+
+#AboutOIC{
+    padding: 50px 20px;
+
+}
+
+#AboutContainer{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    margin: auto;
+}
+
+#AboutImg img{
+    max-width: 90%;
+    height: 300px;
+}
+
+#AboutTxt{
+    max-width: 60%;
+
+}
+
+#AboutTxt h2{
+    font-size: 2em;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#AboutTxt p{
+    font-size: 1.1em;
+}
+
+
+#Why{
+    padding: 50px 20px;
+}
+
+#WhyContainer{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    margin: auto;
+}
+
+#WhyTxt{
+    max-width: 50%;
+}
+
+#WhyTxt h2{
+    font-size: 2em;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#WhyTxt p{
+    font-size: 1.1em;
+}
+
+#WhyImg img{
+    max-width: 90%;
+    height: 300px;
+}
+
+
+
+
+#TechEvents{
+    padding: 50px 20px;
+}
+
+#EventsContainer{
+    display: flex;
+    flex-wrap: wrap;
+    text-align: left;
+}
+
+#Event1, #Event2, #Event3, #EventsIntro{
+    margin: 20px;
+}
+
+#EventsIntro h2{
+    font-size: 2.5em;
+}
+#EventList h2{
+    font-size: 2em;
+}
+#EventList p{
+    font-size: 1.1em;
+}
+
+
+#Final1 {
+    max-width: 100%;
+    outline: auto;
+    outline-color: black;
+    margin-top: 80px;
+}
+
+#Final2 {
+    background-color: #232323;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: flex-start;
+    text-align: left;
+    padding: 50px 40px 20px 40px;
+    gap: 20px;
+    box-sizing: border-box;
+}
+
+#Final2 > div {
+    flex: 1 1 150px;
+    max-width: 300px;
+}
+
+
+#Final2 p{
+    color: white;
+    font-size: 1.1em;
+}
+#Final2 h2{
+    color: rgb(0, 208, 255);
+}
+
+
+
+#Links ul{
+    list-style-type: none;
+    padding-top: 50px;
+}
+
+#Links li{
+    padding: 10px
+}
+#Links a{
+    text-decoration: none;
+    color: white;
+    
+}
+#Links a:visited{
+    color: white;
+}
+
+#Links h3{
+    color: white;
+}
+
+
+
+#getInTouch h3{
+    color: white;
+}
+
+#getInTouch p{
+    margin-top: 50px;
+}
+
+
+
+
+
+@media screen and (max-width: 992px) {
+    #navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+    }
+
+    #navlinks {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+
+    #AboutContainer, #WhyContainer{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #AboutTxt, #WhyTxt{
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    #AbooutImg img, #WhyImg img{
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+
+
+
+
+
+    #Final2 {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    #Final2 > div {
+        max-width: 90%;
+        margin-bottom: 20px;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    #navbar {
+        padding: 5px;
+    }
+
+    #navlinks a {
+        padding: 10px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    #bgImg, #bgImgContainer{
+        max-width: 100%;
+    }
+
+    #TechEvents, #Events1, #Events2, #Events3{
+        padding: 0;
+        margin: 0;
+    }
+
+    #navlinks {
+        gap: 5px;
+    }
+
+    #Final2 {
+        padding: 20px 10px;
+    }
+}
